@@ -1,0 +1,7 @@
+{
+  "event": "crisp_chat",
+  "chat_action": "message_sent",
+  "message_from": "visitor",
+  "is_first_message": true,
+  "page_path": "/pricing/"
+}
